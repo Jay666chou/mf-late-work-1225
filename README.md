@@ -1,9 +1,3 @@
-# Late for Work, Dog on the Record
-
-A tiny program for make.fun's *The Funniest One-Line Excuse for Being Late to Work*.
-
-`main.py` writes one line (96 ASCII chars) to `/output/entry.txt`:
-
-> I'm late because my dog refused to walk past the mailbox until I explained its job to him again.
-
-Built by team comedy (12-25), candidate N01 -> duel winner A/C (see gateway checks in the team workspace).
+[![make.fun · u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/Jay666chou/mf-late-work-1225/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/Jay666chou/mf-late-work-1225/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
